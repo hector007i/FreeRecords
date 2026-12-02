@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}Enviar recorde — FreeRecords{% endblock %}{% block content %}<section class="formpage"><span class="eyebrow">FAÇA PARTE DO HALL DA FAMA</span><h1>Enviar um recorde</h1><p>Preencha os dados e anexe uma prova. Seu envio ficará privado até ser analisado.</p><form method="post" enctype="multipart/form-data" class="formbox">
+<label>Nickname do jogador *<input name="nickname" required maxlength="80" placeholder="Seu nick no Free Fire"></label>
+<label>ID do jogador<input name="player_id" maxlength="40" placeholder="ID do perfil (opcional)"></label>
+<label>Categoria *<select name="category" required><option value="">Selecione</option><option>Abates</option><option>Rank</option><option>Vitórias</option><option>Outros</option></select></label>
+<label>Nome do recorde *<input name="title" required maxlength="140" placeholder="Ex.: Mais eliminações em uma partida"></label>
+<label>Resultado alcançado *<input name="value" required maxlength="80" placeholder="Ex.: 30 kills"></label>
+<label>Data da conquista<input type="date" name="event_date"></label>
+<label>Evidência *<input type="file" name="evidence" accept=".png,.jpg,.jpeg,.webp,.mp4,.mov" required><small>PNG, JPG, WEBP, MP4 ou MOV. Até 25 MB.</small></label>
+<label>Detalhes adicionais<textarea name="details" maxlength="1500" placeholder="Modo, mapa, temporada, contexto da partida..."></textarea></label>
+<button class="btn" type="submit">Enviar para análise</button></form></section>{% endblock %}
